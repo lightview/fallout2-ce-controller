@@ -1,0 +1,18 @@
+Use case: stylized-concept.
+Asset type: ONE production bitmap sprite atlas for a classic late-1990s post-apocalyptic CRPG inventory filter, not a mockup of a whole interface.
+Create an entirely new original icon set. Do not copy any game sprites, mod artwork, logos or existing interface layouts. No input/reference images.
+Canvas: 1536 by 1024, opaque solid near-black background RGB approximately 15,17,14. Exactly 24 separate small rectangular buttons arranged in a precise regular grid: EIGHT columns and THREE rows. No labels, captions, text, letters or numbers anywhere.
+Every button has exactly the same 8:5 width-to-height proportion, same size, aligned at the center of its grid cell, plenty of dark space between buttons. Each column has the SAME category symbol repeated in the three state rows, keeping symbol position and silhouette identical.
+Column 1: four solid square tiles in a 2 by 2 arrangement, means ALL ITEMS.
+Column 2: one generic compact side-profile pistol pointing right, means WEAPONS.
+Column 3: three upright rifle cartridges, means AMMUNITION.
+Column 4: a simple medicine bottle with a large cross on its body, means MEDICINE.
+Column 5: ONE closed book with clearly visible spine and page block, means BOOKS.
+Column 6: one front-view armored breastplate with shoulder guards, means ARMOR.
+Column 7: ONE simple horizontal old-fashioned toothed key, circular bow left, teeth right, means KEYS.
+Column 8: one tied cloth pouch, means MISCELLANEOUS.
+State row 1: normal, dim ochre symbol and dark olive gunmetal housing.
+State row 2: hover, slightly brighter brass symbol and a softly lit inner rim.
+State row 3: selected, bright warm amber symbol, inset/pressed face, clear amber inner edging. No green glow.
+Style: very restrained handcrafted low-resolution pixel-art UI; worn oxidized olive-gray steel, dark recess, tarnished warm ochre stencilled/embossed glyphs, tiny nicks and scratches, chunky silhouettes, crisp hard pixels. Suggest functional old industrial equipment, not shiny fantasy medallions. Orthographic front-on flat sprites, no perspective, no cast shadows outside rectangles.
+Critical output use: every button will be reduced to only 32x20 actual game pixels and enlarged to 48x30 on Deck, so each symbol must be bold, simple and immediately readable. Icons must occupy most of the inner face and have thick strokes; no tiny decorative props, fine lettering, tiny outlines or realistic intricate object renderings. Consistent lighting and identical button frame thickness throughout the atlas. Keep buttons separated and the grid completely regular.

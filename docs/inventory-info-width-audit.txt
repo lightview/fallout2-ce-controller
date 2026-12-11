@@ -1,0 +1,27 @@
+Font101: height=9, line spacing=1, total=10px.
+Deck item-info text area: 574 - 28 = 546px; fixed display height 40px.
+Audited 596 named item prototypes, 114 weapons from this installed EV.
+Uses base prototype prices/weights/full magazine, not every runtime modifier or stack quantity.
+Current text/english folder is Russian CP1251; other localizations/mod versions are not certified by this audit.
+
+Longest weapon info lines:
+627px, pid 162: РУКА 1: Эксклюзивное пневморужье Ред Райдер SE | ВЕС 5 | $3500 | $700/ФУНТ | ПАТРОНЫ: 100/100
+581px, pid 406: РУКА 1: Плазменный пистолет (увел. магазин) | ВЕС 5 | $2750 | $550/ФУНТ | ПАТРОНЫ: 32/32
+578px, pid 405: РУКА 1: Штурмовая винтовка (увел. магазин) | ВЕС 8 | $1300 | $162/ФУНТ | ПАТРОНЫ: 100/100
+563px, pid 398: РУКА 1: Магнум 0,44 (ускоритель перезарядки) | ВЕС 5 | $600 | $120/ФУНТ | ПАТРОНЫ: 6/6
+563px, pid 161: РУКА 1: Пневматическое ружье Ред Райдер | ВЕС 5 | $200 | $40/ФУНТ | ПАТРОНЫ: 100/100
+552px, pid 287: РУКА 1: Охотничье ружье с опт. прицелом | ВЕС 11 | $1500 | $136/ФУНТ | ПАТРОНЫ: 10/10
+548px, pid 401: РУКА 1: Лазерное ружье (увел. магазин) | ВЕС 12 | $5000 | $416/ФУНТ | ПАТРОНЫ: 24/24
+538px, pid 261: РУКА 1: Пневматическое ружье Джонни | ВЕС 5 | $200 | $40/ФУНТ | ПАТРОНЫ: 100/100
+Weapon base info lines exceeding 546px: 7
+
+Longest item names:
+272px, pid 162: Эксклюзивное пневморужье Ред Райдер SE
+250px, pid 256: Фальшивое удостоверение Гражданина
+241px, pid 398: Магнум 0,44 (ускоритель перезарядки)
+240px, pid 495: Карта доступа президентского уровня
+239px, pid 454: Переключатель взрывного устройства
+236px, pid 406: Плазменный пистолет (увел. магазин)
+Skilldex art 119 SKLDXON.FRM: first frame (86, 33)
+Skilldex art 120 SKLDXOFF.FRM: first frame (86, 33)
+Skilldex art 121 SKLDXBOX.FRM: first frame (185, 368)

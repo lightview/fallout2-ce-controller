@@ -1,0 +1,74 @@
+name: Controller preview
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths: ['src/**', 'art/**', 'tests/**', 'tools/**', 'CMakeLists.txt', 'docs/controller-help.json', '.github/workflows/controller-preview.yml']
+  push:
+    branches: [main]
+    paths: ['src/**', 'art/**', 'tests/**', 'tools/**', 'CMakeLists.txt', 'docs/controller-help.json', '.github/workflows/controller-preview.yml']
+permissions:
+  contents: read
+concurrency:
+  group: preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencies
+        run: sudo apt-get update && sudo apt-get install -y libsdl2-dev zlib1g-dev
+      - name: Artwork preparation dependency
+        run: python3 -m pip install "Pillow>=9.1"
+      - name: Controller regression tests
+        run: bash tools/check-controller.sh
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DFALLOUT_VENDORED=OFF -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+      - name: Build
+        run: cmake --build build --parallel 4
+      - name: Dependency notices
+        run: python3 tools/collect_dependency_notices.py build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fallout2-controller-preview-linux-x86_64
+          path: |
+            build/fallout2-ce
+            build/notices/
+  windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S . -B build -A x64 -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+      - name: Build
+        run: cmake --build build --config Release --parallel 4
+      - name: Dependency notices
+        run: python tools/collect_dependency_notices.py build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fallout2-controller-preview-windows-x64
+          path: |
+            build/Release/fallout2-ce.exe
+            build/notices/
+  macos:
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+      - name: Build
+        run: cmake --build build --parallel 4
+      - name: Archive unsigned universal app
+        run: |
+          mv "build/Fallout II Community Edition.app" build/fallout2-ce.app
+          lipo "build/fallout2-ce.app/Contents/MacOS/Fallout II Community Edition" -verify_arch x86_64 arm64
+          ditto -c -k --sequesterRsrc --keepParent build/fallout2-ce.app fallout2-ce-macos.zip
+      - name: Dependency notices
+        run: python3 tools/collect_dependency_notices.py build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fallout2-controller-preview-macos-universal
+          path: |
+            fallout2-ce-macos.zip
+            build/notices/

@@ -1,0 +1,11 @@
+{
+  "version": "v0.1.0-alpha.2-build60",
+  "build": 60,
+  "commit": "dc8db15afa1c1b17f66a6aae05b5f4e9957ea201",
+  "git_history_included": false,
+  "game_data_included": false,
+  "artwork": "project-generated; source prompts and hashes included",
+  "snapshot_kind": "clean-public-root",
+  "public_repository": "https://github.com/lightview/fallout2-ce-controller",
+  "commit_description": "Original private build60 source commit; src/, art/, tests/ and CMake configuration are preserved byte-for-byte in the public root."
+}

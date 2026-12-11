@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "tool": "built-in image_gen",
+  "input_images": [],
+  "sources": {
+    "controller-icons-v1.png": "cb9fd3b9cd1c67a7b9d6c4965c97d65079f36119257f29e6115ffeb5070a5308",
+    "controller-panel-v1.png": "cb2d469ff0ef1153b5ccba305ad423cb395b3aa069060d27341b53a889f9f38c",
+    "controller-icons-v1.prompt.txt": "26f91d6518bfc579c46e712e86734953d908c4e72eb1d3e1d635a2cb0d12e576",
+    "controller-panel-v1.prompt.txt": "8e5ce5a793717e1a8ef323cb8e5523975040706899aae32c7c090f8955e5b537"
+  },
+  "categories": [
+    "all",
+    "weapon",
+    "ammo",
+    "drug",
+    "books",
+    "armor",
+    "keys",
+    "misc"
+  ],
+  "states": [
+    "off",
+    "hover_off",
+    "on"
+  ],
+  "columns": [
+    [
+      24,
+      193
+    ],
+    [
+      213,
+      382
+    ],
+    [
+      402,
+      571
+    ],
+    [
+      591,
+      760
+    ],
+    [
+      780,
+      949
+    ],
+    [
+      969,
+      1138
+    ],
+    [
+      1158,
+      1327
+    ],
+    [
+      1347,
+      1516
+    ]
+  ],
+  "rows": [
+    [
+      203,
+      362
+    ],
+    [
+      435,
+      595
+    ],
+    [
+      667,
+      827
+    ]
+  ],
+  "panel_crop": [
+    304,
+    64,
+    720,
+    1472
+  ],
+  "native_button_size": [
+    32,
+    20
+  ],
+  "deck_button_size": [
+    48,
+    30
+  ],
+  "preparation": "crop, resample, shared palette, nine-slice blank panel; no Inventory Filter pixels or palette",
+  "prepared": {
+    "all-hover_off.png": "62d2e0b4c2a349d68481cad6fdbc3e77b30832b37b84d278faa6ae3898b31e50",
+    "all-off.png": "b5de62ff28c365f07f0edd467c6e08228460ef81d0d352075782f151a6b318c9",
+    "all-on.png": "003994ae356e7a4dce165a2f6d02a8b491452ea90b50e79661ddde7e7cfbcf2a",
+    "ammo-hover_off.png": "f02bf6cedc234d91d700d6d80dd9cd13193a8f980f03dbdf56a393eb9f5f6dc2",
+    "ammo-off.png": "b6776b3e72165b31f4bf45c774c06159360691736f74f42f2136e2a5824999b2",
+    "ammo-on.png": "95d0041564bf3157f08e92656a6cbe1235e314307f1f09218858bae28f72c68c",
+    "armor-hover_off.png": "a426d7096987d7cce06f8964bc5fe3b7222d83f0a612b5dbff7fc49131b51896",
+    "armor-off.png": "781534752c3713f3582c47c6c32dc904b55e2a26968dc78b6bebd20bc1e096b3",
+    "armor-on.png": "085e6f255ef081773f7dcad51c476b015cbbaaec62c0cf158f19eb666b58710b",
+    "books-hover_off.png": "f5e17f34cc55977ee846c8bfe4473ee86c7458193c9fdace3915ff49a3c2862b",
+    "books-off.png": "4812498380257b72abb5f30e5f29e17e5f944da400c80b30a36b32fc276dc852",
+    "books-on.png": "cec20307a486a6481056a1a49f923365d5fa29fe291c6b9d710e4c37843da29f",
+    "drug-hover_off.png": "bee2a180a32e8ae1a03f0b72689f8571fd2f67e66b27fa79b4915397b8af4a8f",
+    "drug-off.png": "b14a297abf2d1185985ae2bd31c04e7d98ff756eee549635262d8eea15f39144",
+    "drug-on.png": "9dab067ef2ff526bad000b383b3b9e621e4c7141fb148e986cde2579465fdb81",
+    "keys-hover_off.png": "fc7cc33844ed9a0a2a9833569de00567b62113c11822867d8dbc4d1d0632e194",
+    "keys-off.png": "76a2b884ebd1b2c05a7614890da793278bca1fb009815f9834138ec6fbb80e2f",
+    "keys-on.png": "986415ba7aa6c7a6654f46d84ced9d90a68f2a9676d16cad559be4ad226f0665",
+    "misc-hover_off.png": "d88b370de9d8d38b9cf0fbafed6d904b451760ac434d50392c74cde7c1a853ff",
+    "misc-off.png": "de2b072564ee94d82d2c4e3c66b9d790b76a60066c46cdb22afd973b1a998cbb",
+    "misc-on.png": "db603d53e66d9cfd9c78842883ea7357eca9d21c0b21932d720de8bea9614285",
+    "panel-horizontal.png": "460d705860b91416c49f93125ba44252c2d230c85a39e3574bd9e91a82c790dd",
+    "panel-vertical.png": "896c91ae38095c89340db164d704a140e8565b2499965b7b37f4bd07e621e819",
+    "weapon-hover_off.png": "5debf50b0bd07ba62efdfccb32f78cd28862b5627e5a01477f61cff9d91fdc81",
+    "weapon-off.png": "d823126d930512f4f64076ea16d229d1c05174464baa1d0ab5d31efcd0b7def5",
+    "weapon-on.png": "fcf79257df857733bc69aae8fbc777b0cbf45928b0ec5117cf9d39c936bcd1ed"
+  }
+}

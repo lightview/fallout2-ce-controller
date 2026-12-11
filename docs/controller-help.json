@@ -1,0 +1,510 @@
+[
+  {
+    "title": {
+      "en": "START HERE",
+      "ru": "С ЧЕГО НАЧАТЬ"
+    },
+    "lines": [
+      {
+        "en": "Controller Preview - build 60 (early test release)",
+        "ru": "Controller Preview - build 60 (тестовая версия)"
+      },
+      {
+        "en": "F1 in the main menu or world: this guide.",
+        "ru": "F1 в главном меню или игре: эта справка."
+      },
+      {
+        "en": "Main menu: View also opens this guide.",
+        "ru": "Главное меню: View тоже открывает справку."
+      },
+      {
+        "en": "In the world: L5 > Controls / Language.",
+        "ru": "В игре: L5 > Управление / Язык."
+      },
+      {
+        "en": "Left/Right or L1/R1: page. Y / L: added UI language.",
+        "ru": "</> или L1/R1: страница. Y / L: язык дополнений."
+      },
+      {
+        "en": "Language: AUTO follows the installed game language.",
+        "ru": "Язык: AUTO следует языку установленной игры."
+      },
+      {
+        "en": "ENGLISH / RUSSIAN override added interface labels only.",
+        "ru": "ENGLISH / RUSSIAN меняют только наши подписи."
+      },
+      {
+        "en": "Russian labels require Cyrillic game fonts.",
+        "ru": "Русским подписям нужны игровые шрифты с кириллицей."
+      },
+      {
+        "en": "Game dialogue, item names and fonts come from your data.",
+        "ru": "Диалоги, имена предметов и шрифты берутся из игры."
+      },
+      {
+        "en": "Mouse and normal keyboard hotkeys remain available.",
+        "ru": "Мышь и обычные горячие клавиши работают как раньше."
+      },
+      {
+        "en": "Deck paddles: upper L4/R4, lower L5/R5.",
+        "ru": "Кнопки сзади Deck: верхние L4/R4, нижние L5/R5."
+      },
+      {
+        "en": "Ordinary pads: use keyboard/mouse for missing paddles.",
+        "ru": "Обычный геймпад: недостающие кнопки заменяет клавиатура."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "WORLD & CURSOR",
+      "ru": "МИР И КУРСОР"
+    },
+    "lines": [
+      {
+        "en": "Right stick / trackpad: cursor. Left stick: pan map.",
+        "ru": "Правый стик / трекпад: курсор. Левый стик: обзор карты."
+      },
+      {
+        "en": "A / R2: click or confirm the current action.",
+        "ru": "A / R2: клик или подтверждение текущего действия."
+      },
+      {
+        "en": "L2: right click, cycle move / action / attack cursor.",
+        "ru": "L2: правый клик, смена курсора движения / действия / атаки."
+      },
+      {
+        "en": "Choose the action cursor to open doors or talk.",
+        "ru": "Чтобы открыть дверь или поговорить, выберите курсор действия."
+      },
+      {
+        "en": "B: cancel / back. Start: options.",
+        "ru": "B: отмена / назад. Start: меню настроек."
+      },
+      {
+        "en": "D-pad Up: automap. Right: inventory.",
+        "ru": "Крестовина вверх: карта. Вправо: инвентарь."
+      },
+      {
+        "en": "D-pad Left: character. Down: Skilldex.",
+        "ru": "Крестовина влево: персонаж. Вниз: навыки."
+      },
+      {
+        "en": "L3: Pip-Boy. L4: rest.",
+        "ru": "L3: Пип-бой. L4: отдых."
+      },
+      {
+        "en": "X: reload. Y: next attack mode. R4: swap active hand.",
+        "ru": "X: перезарядка. Y: вид атаки. R4: смена руки."
+      },
+      {
+        "en": "Sneaking prevents running unless Silent Running allows it.",
+        "ru": "В скрытности герой идёт, пока нет Бесшумного бега."
+      },
+      {
+        "en": "L5: quick menu. X saves; Y asks to quick load.",
+        "ru": "L5: быстрое меню. X: сохранить; Y: быстрая загрузка."
+      },
+      {
+        "en": "Quick menu is available outside combat.",
+        "ru": "Быстрое меню доступно вне боя."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "COMBAT & TARGETS",
+      "ru": "БОЙ И ЦЕЛИ"
+    },
+    "lines": [
+      {
+        "en": "R5: request combat start / end.",
+        "ru": "R5: начать / попытаться завершить бой."
+      },
+      {
+        "en": "View on your turn: select nearest visible opponent.",
+        "ru": "View в свой ход: ближайший видимый противник."
+      },
+      {
+        "en": "Left/Right: cycle visible opponents.",
+        "ru": "Влево/вправо: переключение видимых противников."
+      },
+      {
+        "en": "The chosen target has a cyan outline.",
+        "ru": "Выбранная цель выделена бирюзовым."
+      },
+      {
+        "en": "A: attack with the current hand and attack mode.",
+        "ru": "A: атака текущим оружием и выбранным видом атаки."
+      },
+      {
+        "en": "Selection is free; attacks use normal AP and ammunition.",
+        "ru": "Выбор бесплатен; атака тратит обычные ОД и патроны."
+      },
+      {
+        "en": "B: cancel aim and request normal combat exit.",
+        "ru": "B: убрать прицел и попытаться завершить бой."
+      },
+      {
+        "en": "Enemies can prevent combat ending; B does not end your turn.",
+        "ru": "Враги могут помешать выходу; B не передаёт ход."
+      },
+      {
+        "en": "R1 / Space: end your turn (native end-turn button also works).",
+        "ru": "R1 / Пробел: конец хода. Штатная кнопка интерфейса тоже работает."
+      },
+      {
+        "en": "Down > A with a weapon also starts native weapon use.",
+        "ru": "Вниз > A с оружием тоже включает его штатное применение."
+      },
+      {
+        "en": "You still choose whether to fire; View never fires for you.",
+        "ru": "Вы сами подтверждаете выстрел; View только выбирает цель."
+      },
+      {
+        "en": "L2 still changes cursor mode for tactical movement.",
+        "ru": "L2 меняет режим курсора для тактического передвижения."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "LOOT & INVENTORY",
+      "ru": "ЛУТ И ИНВЕНТАРЬ"
+    },
+    "lines": [
+      {
+        "en": "Hold L1: highlight floor items and nonempty corpses.",
+        "ru": "Удерживайте L1: подсветка предметов и непустых трупов."
+      },
+      {
+        "en": "Hold L1 + direction: focus ground loot in that direction.",
+        "ru": "L1 + направление: выбрать лежащий там предмет или труп."
+      },
+      {
+        "en": "A: pick up / search using normal movement and AP.",
+        "ru": "A: подобрать / обыскать с обычным движением и тратой ОД."
+      },
+      {
+        "en": "View outside combat: nearest visible nonempty corpse.",
+        "ru": "View вне боя: ближайший видимый непустой труп."
+      },
+      {
+        "en": "In inventory/loot: Up/Down selects an item.",
+        "ru": "В инвентаре/луте вверх/вниз выбирают предмет."
+      },
+      {
+        "en": "Loot: Left/Right changes side, A transfers, X takes all.",
+        "ru": "Лут: </> меняют сторону, A переносит, X берёт всё."
+      },
+      {
+        "en": "Loot Y: unload weapons; All reveals the new ammo.",
+        "ru": "Y в луте: разрядить оружие; Все покажет новые патроны."
+      },
+      {
+        "en": "Inventory A: hand 1; X: hand 2; Y: use selected item.",
+        "ru": "Инвентарь: A в руку 1; X в руку 2; Y применить предмет."
+      },
+      {
+        "en": "Left/Right: item list / equipment slots.",
+        "ru": "Влево/вправо: список предметов / слоты снаряжения."
+      },
+      {
+        "en": "L1: next category. Click an active icon to clear its filter.",
+        "ru": "L1: следующая категория. Повторный клик снимает фильтр."
+      },
+      {
+        "en": "Windows open with All. Release held L1 before filtering.",
+        "ru": "Окно открывается со Всеми. Для фильтра сначала отпустите L1."
+      },
+      {
+        "en": "B: close. Mouse drag-and-drop remains available.",
+        "ru": "B: закрыть. Перенос мышью тоже работает."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "TRADE & QUANTITIES",
+      "ru": "ТОРГОВЛЯ И КОЛИЧЕСТВО"
+    },
+    "lines": [
+      {
+        "en": "Barter: Left/Right selects a panel, Up/Down selects item.",
+        "ru": "Торговля: </> выбирают панель, вверх/вниз предмет."
+      },
+      {
+        "en": "A: move item between inventory and the adjacent offer.",
+        "ru": "A: перенос предмета между инвентарём и своим столом."
+      },
+      {
+        "en": "Y: offer the deal. B: return to conversation.",
+        "ru": "Y: предложить сделку. B: вернуться к разговору."
+      },
+      {
+        "en": "L1: filter the active inventory panel. R1: sort active panel.",
+        "ru": "L1: фильтр активной панели инвентаря. R1: сортировка панели."
+      },
+      {
+        "en": "Both sets of category icons also accept mouse clicks.",
+        "ru": "Оба набора иконок категорий нажимаются мышью."
+      },
+      {
+        "en": "Quantity: Up/Down changes the amount; hold to repeat.",
+        "ru": "Количество: вверх/вниз меняют число; удерживайте для повтора."
+      },
+      {
+        "en": "L1/R1 selects a step of 1, 10, 100 or 1000.",
+        "ru": "L1/R1 выбирают шаг 1, 10, 100 или 1000."
+      },
+      {
+        "en": "Y: maximum. A: confirm. B: cancel.",
+        "ru": "Y: максимум. A: подтвердить. B: отменить."
+      },
+      {
+        "en": "Prices and item details use the installed item names.",
+        "ru": "Цены и сведения используют имена из установленной игры."
+      },
+      {
+        "en": "Long item details wrap into a second line.",
+        "ru": "Длинные сведения о предмете переходят на вторую строку."
+      },
+      {
+        "en": "Stealing uses normal checks, reactions and experience.",
+        "ru": "Кража использует обычные проверки, реакции и опыт."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "SKILLDEX",
+      "ru": "НАВЫКИ"
+    },
+    "lines": [
+      {
+        "en": "D-pad Down opens Skilldex; release, then choose a skill.",
+        "ru": "Вниз открывает навыки; отпустите кнопку, затем выберите:"
+      },
+      {
+        "en": "Up = 1 Sneak       Right = 2 Lockpick",
+        "ru": "Вверх = 1 Скрытность       Вправо = 2 Взлом"
+      },
+      {
+        "en": "Down = 3 Steal     Left = 4 Traps",
+        "ru": "Вниз = 3 Кража            Влево = 4 Ловушки"
+      },
+      {
+        "en": "L1 = 5 First Aid   L2 = 6 Doctor",
+        "ru": "L1 = 5 Первая помощь     L2 = 6 Доктор"
+      },
+      {
+        "en": "R1 = 7 Science     R2 = 8 Repair",
+        "ru": "R1 = 7 Наука             R2 = 8 Ремонт"
+      },
+      {
+        "en": "A: use active hand instead of a skill. B: cancel.",
+        "ru": "A: предмет из активной руки. B: отмена."
+      },
+      {
+        "en": "First Aid / Doctor initially focus your own character.",
+        "ru": "Первая помощь / Доктор сначала наводятся на героя."
+      },
+      {
+        "en": "Lockpick focuses a visible door or container.",
+        "ru": "Взлом наводится на видимую дверь или контейнер."
+      },
+      {
+        "en": "Steal focuses a visible living NPC.",
+        "ru": "Кража наводится на видимого живого персонажа."
+      },
+      {
+        "en": "Left/Right: choose another target. A / R2: apply.",
+        "ru": "</>: другая цель. A / R2: применить."
+      },
+      {
+        "en": "Repeat Down > same skill for one new attempt on that target.",
+        "ru": "Повторите Вниз > тот же навык для ещё одной попытки."
+      },
+      {
+        "en": "Science / Repair / Traps: choose the first target manually.",
+        "ru": "Наука / Ремонт / Ловушки: первую цель выбираете вручную."
+      },
+      {
+        "en": "Science / Repair can retry on the same object under cursor.",
+        "ru": "Наука / Ремонт повторяются на том же объекте под курсором."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "ITEMS IN HAND",
+      "ru": "ПРЕДМЕТЫ В РУКЕ"
+    },
+    "lines": [
+      {
+        "en": "Down > A: activate the item in the active hand.",
+        "ru": "Вниз > A: использовать предмет из активной руки."
+      },
+      {
+        "en": "Weapon / unarmed: enter normal attack mode.",
+        "ru": "Оружие / пустая рука: обычный режим атаки."
+      },
+      {
+        "en": "Lockpicks: select a nearby visible door / container.",
+        "ru": "Отмычки: выбор видимой двери или контейнера поблизости."
+      },
+      {
+        "en": "Medical bags: select yourself or another visible patient.",
+        "ru": "Медицинские наборы: выбор героя или видимого пациента."
+      },
+      {
+        "en": "Repair tools: choose the first object manually.",
+        "ru": "Ремонтные инструменты: первую цель выбираете вручную."
+      },
+      {
+        "en": "A / R2 applies the selected item to the chosen object.",
+        "ru": "A / R2 применяют предмет к выбранному объекту."
+      },
+      {
+        "en": "Repeat Down > A to try again on the same selected object.",
+        "ru": "Повторите Вниз > A для ещё одной попытки на той же цели."
+      },
+      {
+        "en": "Outside combat, stock tools retain the use-on cursor.",
+        "ru": "Вне боя стандартные инструменты сохраняют курсор применения."
+      },
+      {
+        "en": "Each fresh A / R2 press performs one normal attempt.",
+        "ru": "Каждое новое нажатие A / R2 делает одну обычную попытку."
+      },
+      {
+        "en": "B cancels item/skill targeting and restores movement.",
+        "ru": "B отменяет применение предмета/навыка и возвращает движение."
+      },
+      {
+        "en": "Tool bonuses depend on actual item use, not carrying it.",
+        "ru": "Бонус инструмента зависит от применения, а не наличия в руке."
+      },
+      {
+        "en": "All item costs, checks and scripts remain native.",
+        "ru": "Расходы, проверки и скрипты предметов остаются штатными."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "CHARACTER & NAME",
+      "ru": "ПЕРСОНАЖ И ИМЯ"
+    },
+    "lines": [
+      {
+        "en": "New Game initially selects Create. A opens the action.",
+        "ru": "Новая игра: сразу выбран пункт Создать. A подтверждает."
+      },
+      {
+        "en": "Hero screen: Left/Right hero; Up/Down action; Y creates.",
+        "ru": "Экран героя: </> герой; вверх/вниз действие; Y создать."
+      },
+      {
+        "en": "Creation: L1/R1 or Tab changes the editable section.",
+        "ru": "Создание: L1/R1 или Tab меняют раздел."
+      },
+      {
+        "en": "Up/Down selects a row; Left/Right adjusts SPECIAL.",
+        "ru": "Вверх/вниз выбирают строку; </> меняют SPECIAL."
+      },
+      {
+        "en": "Traits: Left/Right changes column; A toggles the trait.",
+        "ru": "Особенности: </> меняют столбец; A выбирает особенность."
+      },
+      {
+        "en": "Identity: Left/Right selects name / age / sex; A edits.",
+        "ru": "Личные данные: </> имя / возраст / пол; A изменить."
+      },
+      {
+        "en": "Start / Enter: Done. B / Esc: cancel.",
+        "ru": "Start / Enter: Готово. B / Esc: отмена."
+      },
+      {
+        "en": "Name keyboard: arrows select, A types a letter.",
+        "ru": "Клавиатура имени: стрелки выбирают, A вводит букву."
+      },
+      {
+        "en": "L1: ENG/RUS layout. R1: case. X: erase. Y: space.",
+        "ru": "L1: АНГ/РУС. R1: регистр. X: стереть. Y: пробел."
+      },
+      {
+        "en": "Start accepts name. B asks to save an edited name.",
+        "ru": "Start сохраняет имя. B спрашивает о сохранении изменений."
+      },
+      {
+        "en": "In that prompt: A saves, X discards, B resumes editing.",
+        "ru": "В запросе: A сохранить, X сбросить, B продолжить ввод."
+      },
+      {
+        "en": "After a level-up/perk, character view focuses skill points.",
+        "ru": "После уровня/перка экран персонажа выделяет навыки."
+      },
+      {
+        "en": "Hold Left/Right to repeat skill-point adjustment.",
+        "ru": "Удерживайте </> для распределения очков навыков."
+      }
+    ]
+  },
+  {
+    "title": {
+      "en": "SPEED & KEYBOARD",
+      "ru": "СКОРОСТЬ И КЛАВИАТУРА"
+    },
+    "lines": [
+      {
+        "en": "R3: animation speed selector (world only).",
+        "ru": "R3: меню скорости анимаций (только в игровом мире)."
+      },
+      {
+        "en": "Down 1x | Left 2x | Right 3x | Up 5x.",
+        "ru": "Вниз 1x | Влево 2x | Вправо 3x | Вверх 5x."
+      },
+      {
+        "en": "Direction applies and closes. B / R3 cancels.",
+        "ru": "Направление применяет и закрывает. B / R3: отмена."
+      },
+      {
+        "en": "The current speed stays visible above the interface bar.",
+        "ru": "Текущая скорость видна над нижней панелью."
+      },
+      {
+        "en": "Default 1x each launch; AP and damage are unchanged.",
+        "ru": "При запуске 1x; ОД и урон остаются прежними."
+      },
+      {
+        "en": "Keyboard: I inventory, C character, P Pip-Boy, S Skilldex.",
+        "ru": "Клавиатура: I инвентарь, C персонаж, P Пип-бой, S навыки."
+      },
+      {
+        "en": "A: start combat. N: next attack mode. B: swap hand.",
+        "ru": "A: начать бой. N: вид атаки. B: смена руки."
+      },
+      {
+        "en": "R: reload. Space: end turn. Esc: options / back.",
+        "ru": "R: перезарядка. Пробел: конец хода. Esc: меню / назад."
+      },
+      {
+        "en": "1..8: skills in the same order as the Skilldex page.",
+        "ru": "1..8: навыки в порядке со страницы Навыки."
+      },
+      {
+        "en": "F4 / F5: save / load. F6 / F7: quick save / quick load.",
+        "ru": "F4 / F5: сохранить / загрузить. F6 / F7: быстрое сохранение / загрузка."
+      },
+      {
+        "en": "F1: this guide. Shift+F1: original keyboard help (world).",
+        "ru": "F1: эта справка. Shift+F1: оригинальная справка (в игре)."
+      },
+      {
+        "en": "Preview: report build, language, steps and a screenshot.",
+        "ru": "Тестовая версия: к багу приложите билд, язык, шаги и скриншот."
+      }
+    ]
+  }
+]
