@@ -1,3 +1,5 @@
+> Historical notes for build 59. Permission for the graphics was subsequently granted for this project. See [NOTICE.md](../NOTICE.md).
+
 # Build 59 release checks
 
 The preview workflow is `.github/workflows/controller-preview.yml`.

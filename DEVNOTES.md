@@ -1,3 +1,7 @@
+# Build 61 — Inventory Filter
+
+Restored all 24 button states, both panels and the palette from build 59 with permission from Mr.Stalin. See [credits](NOTICE.md) and [artwork checks](docs/inventory-filter-reference.md). The code handling input, layout and gameplay is unchanged.
+
 # Build60 — самостоятельная графика Inventory Filter
 
 - По просьбе пользователя весь набор заменён: 8 категорий × 3 состояния,

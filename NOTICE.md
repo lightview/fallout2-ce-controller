@@ -12,35 +12,25 @@ Linked dependencies retain their own notices, included with binary packages.
 Fallout game data, fonts, movies, dialogue, original art archives, installed mods
 and saved games are not supplied. Users provide their own game data.
 
-## Current inventory graphics — build60 onward
+## Inventory Filter artwork in build 61
 
-All eight category symbols, all three button states, the blank panel, and the
-shared palette are prepared from new project-generated source artwork.
-The built-in image_gen tool generated the icon atlas and blank housing from text
-prompts, with **no input images**. No Inventory Filter PCX, old sprite, or old
-palette is an input to the current preparation pipeline.
+[Inventory Filter](https://gitverse.ru/FalloutMods/Fallout2-InventoryFilter) by **Mr.Stalin** provides
+the Weapons, Ammo, Medicine, Armor and Misc buttons in three states, the metal
+frame used for both panel layouts and the shared palette. The filter concept
+was inspired by JimTheDinosaur’s Inventory Sort Buttons.
 
-Sources and exact prompts are in `art/reference/controller-icons-v1.*` and
-`controller-panel-v1.*`. SHA256 hashes, crop rectangles and preparation details
-are in `controller-ui-v1.provenance.json`. `tools/prepare_inventory_filter_art.py`
-extracts/resamples the source sprites, creates a shared palette, assembles panel
-pieces and embeds the resulting bytes. The preview and native PNGs are in
-`art/inventory-filter`. Generation is recorded as provenance, not as a guarantee
-that no other image could ever resemble an output.
+Mr.Stalin confirmed authorship and gave this project permission to use the
+graphics in its public source repository and distributed builds, including
+resizing and extending the set. This permission applies to this project.
+No separate license for reuse of the artwork in unrelated projects is implied.
 
-## Earlier development history
+The All, Books and Keys buttons are project additions prepared from generated
+artwork for the earlier controller preview. The engine embeds the indexed PNGs
+from `art/inventory-filter/`. Their hashes are recorded in `manifest.json`.
+No external mod installation is needed for these buttons.
 
-Builds through 59 used some graphics extracted from the author's local installed
-Inventory Filter mod: `mods/InventoryFilter.dat/pcx/InvFilterArt/common/`.
-The public mirror identifies the mod as by Mr.Stalin, based on JimTheDinosaur's
-Inventory Sort Buttons idea: https://github.com/rotators/InventoryFilter.
-No redistribution grant for those images was established in the inspected material.
+## Earlier public release
 
-Those images and derivative panels have been replaced in the current source tree
-and new binaries. Earlier reference sheets are also removed from the current tree.
-Old commits/tags in the private development repository still retain earlier files;
-its history has not been rewritten. A current-tree source archive contains no Git
-history. Use that clean snapshot for distribution or for starting a public mirror;
-do not describe the old development history as containing only the new artwork.
-
-This public repository begins with a clean build60 snapshot; it contains none of those older commits or tags. The private development repository is separate. See docs/publication.md.
+Build 60 used a fully generated set. Its source sheets and prompts under
+`art/reference/` document that release. See `docs/publication.md` for the
+origin of the public repository.

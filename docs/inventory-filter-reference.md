@@ -1,7 +1,19 @@
-> Historical investigation of the former build42–59 artwork. Build60 replaces
-> every sprite, frame and palette with text-generated project assets; see
-> [current artwork](generated-inventory-art.md). Earlier reference sheets were
-> removed from the current tree and remain only in private Git history.
+# Inventory Filter in build 61
+
+[Mr.Stalin’s Inventory Filter](https://gitverse.ru/FalloutMods/Fallout2-InventoryFilter) supplied five category buttons
+and the panel frame, used with permission. See [NOTICE.md](../NOTICE.md).
+The project added All, Books and Keys. Eight categories have normal, hover and
+selected states at 32×20. The large panel uses 48×30 buttons.
+
+The indexed PNGs in `art/inventory-filter/` are the source for this release.
+To update a sprite, update its SHA256 in `manifest.json`, run
+`python3 tools/prepare_inventory_filter_art.py` with Pillow installed, then run
+`python3 tools/prepare_inventory_filter_art.py --check`. The latter verifies
+hashes, geometry, palette, distinct states and the embedded C++ data.
+The [preview](../art/inventory-filter/native-sprites-preview.png) shows the
+sprites before the game maps them to its active palette.
+
+---
 
 # Inventory Filter: образец графики для CE
 

@@ -20,20 +20,5 @@ The small book uses one closed volume, not a stack. Thick silhouettes keep the
 key, cartridges, bottle and weapon visible at native size. The selected state
 uses warm amber; filter state and click/L1 behavior are unchanged.
 
-```sh
-python3 -m pip install "Pillow>=9.1"
-python3 tools/prepare_inventory_filter_art.py --prepare
-python3 tools/prepare_inventory_filter_art.py --check
-```
-
-`--prepare` re-extracts the reference images and records a provenance manifest.
-With no flag the tool only embeds already prepared native PNGs and builds the
-preview. `--check` verifies source/prepared hashes, dimensions, shared palette,
-three distinct states and exact agreement with the C++ header. It needs no game
-installation or files from Inventory Filter.
-
-Preview: `art/inventory-filter/native-sprites-preview.png` shows all three states,
-32×20 and 48×30 actual sizes, and complete compact/Deck panels.
-
-Old screenshots/borrowed imagery remain only in earlier private Git history.
-The current source export is a snapshot without that history; see NOTICE.md.
+These instructions describe the historical [build 60 source](https://github.com/lightview/fallout2-ce-controller/tree/controller-v0.1.0-alpha.2).
+For the current panel see [Inventory Filter in build 61](inventory-filter-reference.md).

@@ -1,10 +1,10 @@
-# Controls — build 60
+# Controls — build 61
 
 [English](controls.en.md) | [Русский](controls.ru.md)
 
 ## START HERE
 
-- Controller Preview - build 60 (early test release)
+- Controller Preview - build 61 (early test release)
 - F1 in the main menu or world: this guide.
 - Main menu: View also opens this guide.
 - In the world: L5 > Controls / Language.

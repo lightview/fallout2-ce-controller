@@ -4,7 +4,7 @@
 
 Модифицированная версия [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce)
 с управлением для Steam Deck и сохранённой поддержкой мыши и клавиатуры.
-**Build 60 / v0.1.0-alpha.2** — ранняя тестовая версия нашего форка.
+**Build 61 / v0.1.0-alpha.3** — ранняя тестовая версия нашего форка.
 Это не официальный релиз исходного CE. Игровых данных Fallout 2 в комплекте нет.
 
 ## Что добавлено
@@ -51,7 +51,7 @@ ui_language=auto
 Нужна своя приобретённая Fallout 2. Сначала сохраните копию игры, настроек и сохранений.
 Пробовать удобнее в отдельной папке; для каждой игры/мода используйте свою папку.
 
-Скачайте **build 60** со [страницы Releases](https://github.com/lightview/fallout2-ce-controller/releases/tag/controller-v0.1.0-alpha.2).
+Скачайте **build 61** со [страницы Releases](https://github.com/lightview/fallout2-ce-controller/releases/tag/controller-v0.1.0-alpha.3).
 Распакуйте пакет своей платформы и следуйте `INSTALL.ru.md`. Исполняемый файл должен
 лежать рядом с вашими `master.dat`, `critter.dat`, `data/` и `fallout2.cfg`.
 Свой конфиг сохраняйте: пакет его не заменяет.
@@ -121,7 +121,7 @@ cmake --build build --config Release --parallel
 Для Linux с системными SDL2/zlib добавьте `-DFALLOUT_VENDORED=OFF`.
 Контроллерные тесты на Linux: `bash tools/check-controller.sh`; нужны C++17,
 Python 3 и заголовки SDL2. CI собирает Linux, Windows и универсальное приложение macOS. Предыдущая версия прошла все три
-платформы; build60 дополнительно проверяет исходники новой графики.
+платформы; build61 проверяет графику фильтра и её соответствие исходникам.
 
 Справка хранится в `docs/controller-help.json` в UTF-8. После правок выполните
 `python3 tools/generate_controller_help.py`: он создаёт игровые строки CP1251
@@ -134,12 +134,6 @@ Python 3 и заголовки SDL2. CI собирает Linux, Windows и ун�
 Проект не связан с авторами оригинального Fallout и сопровождающими исходного CE.
 Изменения и источники графики перечислены в [NOTICE.md](NOTICE.md).
 
-**Новая графика:** в build60 все кнопки фильтра, металлическая панель и палитра
-заменены [сгенерированным для проекта набором](docs/generated-inventory-art.md).
-Точные промпты, исходные изображения и хеши подготовки включены. В текущем снимке
-исходников нет прежних спрайтов Inventory Filter. Старые приватные коммиты сохраняют
-прежние референсы; архив исходников экспортирует текущие файлы без Git-истории.
-Подробнее — [NOTICE.md](NOTICE.md).
-
+Иконки пяти категорий и рамка из [Inventory Filter](https://gitverse.ru/FalloutMods/Fallout2-InventoryFilter) используются с разрешения **Mr.Stalin**. «Всё», «Книги» и «Ключи» добавлены в нашем проекте. [Посмотреть панель](art/inventory-filter/native-sprites-preview.png).
 
 История этого публичного репозитория начинается с чистого снимка build60. Прежняя приватная история не переносилась. См. [происхождение снимка](docs/publication.md).

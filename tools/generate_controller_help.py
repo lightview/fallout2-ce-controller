@@ -31,7 +31,7 @@ def outputs():
     code.append('};')
     result = {'src/controller_help_data.h': '\n'.join(code) + '\n'}
     for language in ('en', 'ru'):
-        guide = ['# ' + ('Controls — build 60' if language == 'en' else 'Управление — build 60'), '',
+        guide = ['# ' + ('Controls — build 61' if language == 'en' else 'Управление — build 61'), '',
                  '[English](controls.en.md) | [Русский](controls.ru.md)', '']
         for page in pages:
             guide += ['## ' + page['title'][language], '']

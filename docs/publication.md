@@ -2,6 +2,8 @@
 
 Public repository: https://github.com/lightview/fallout2-ce-controller
 
+This document describes the initial build 60 only. Build 61 uses [Inventory Filter artwork with permission](../NOTICE.md).
+
 This repository starts from the verified `v0.1.0-alpha.2-build60-source.zip`
 snapshot. The archive SHA256 is
 `4f1b113832cb277d98eb053183c59f8b48c342145f64ca4714cead2403a687b4`.
@@ -22,7 +24,7 @@ source archives additionally include these public-repository documentation chang
 No earlier branches, tags, commits, release drafts, Actions logs or local game data
 were imported. Earlier development notes are text descriptions only. Previous
 Inventory Filter reference images are not present in this source snapshot.
-Current graphics provenance is in `art/reference/controller-ui-v1.provenance.json`.
+Build 60 graphics provenance is in `art/reference/controller-ui-v1.provenance.json`.
 
 The original private repository remains separate. Existing clones of it must not
 force-push their old history here. For public development, make a fresh clone:

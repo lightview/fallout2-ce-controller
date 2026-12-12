@@ -1,10 +1,10 @@
-# Управление — build 60
+# Управление — build 61
 
 [English](controls.en.md) | [Русский](controls.ru.md)
 
 ## С ЧЕГО НАЧАТЬ
 
-- Controller Preview - build 60 (тестовая версия)
+- Controller Preview - build 61 (тестовая версия)
 - F1 в главном меню или игре: эта справка.
 - Главное меню: View тоже открывает справку.
 - В игре: L5 > Управление / Язык.

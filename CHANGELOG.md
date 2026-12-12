@@ -1,5 +1,13 @@
 # Controller Preview changelog
 
+## v0.1.0-alpha.3 — build 61
+
+- Restore the classic inventory, loot and barter panels from build 59.
+  Five category icons and the metal frame come from [Inventory Filter](https://gitverse.ru/FalloutMods/Fallout2-InventoryFilter)
+  by Mr.Stalin, used with permission. All, Books and Keys complete the set.
+- Keep the existing layout, Deck scaling, controller bindings and mouse behavior.
+- Verify all 24 button images, both panels and the embedded palette during CI.
+
 ## v0.1.0-alpha.2 — build 60
 
 - Replace all eight inventory category graphics and all three button states with

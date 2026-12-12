@@ -4,7 +4,7 @@
 
 A modified fork of [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce)
 focused on playing classic Fallout 2 with Steam Deck controls, while keeping mouse
-and keyboard input. This is **build 60 / v0.1.0-alpha.2**, an early testing preview,
+and keyboard input. This is **build 61 / v0.1.0-alpha.3**, an early testing preview,
 not the upstream CE release. It does not include Fallout 2 or its game data.
 
 ## What is included
@@ -54,7 +54,7 @@ Use your own legally obtained Fallout 2 installation. Back up your game folder,
 configuration and saves before testing. Keep a separate folder for each game/mod.
 There is no need to replace a working installation to try this fork.
 
-Download **build 60** from the [Releases page](https://github.com/lightview/fallout2-ce-controller/releases/tag/controller-v0.1.0-alpha.2).
+Download **build 61** from the [Releases page](https://github.com/lightview/fallout2-ce-controller/releases/tag/controller-v0.1.0-alpha.3).
 Download the package matching your platform, extract it, read `INSTALL.en.md`,
 and put the executable alongside your own `master.dat`, `critter.dat`, `data/`
 and `fallout2.cfg`. Keep your existing configuration; the package does not replace it.
@@ -128,7 +128,7 @@ cmake --build build --config Release --parallel
 For Linux with system SDL2/zlib add `-DFALLOUT_VENDORED=OFF`. On Linux, controller
 regression tests run with `bash tools/check-controller.sh` (C++17, Python 3 and
 SDL2 development headers required). The preview CI builds Linux, Windows and a macOS universal app. The previous
-preview passed all three platforms; build60 also verifies the new artwork inputs.
+preview passed all three platforms; build61 verifies all embedded filter graphics.
 
 Help has a shared UTF-8 catalog in `docs/controller-help.json`; run
 `python3 tools/generate_controller_help.py` after editing it. This generates CP1251
@@ -147,12 +147,6 @@ This is a **modified** version of alexbatalov's Fallout 2 CE, distributed under 
 affiliated with the original Fallout developers or the upstream CE maintainers.
 See [NOTICE.md](NOTICE.md) for modifications and third-party artwork provenance.
 
-**Current artwork:** build60 replaces every filter button and panel with
-[project-generated images](docs/generated-inventory-art.md), including a new palette.
-Text-only prompts, original generated sources and preparation hashes are included.
-The current source snapshot contains no borrowed Inventory Filter sprites. Earlier
-private development commits still contain the former reference assets; a source
-archive exports only the current tree, without Git history. See [NOTICE.md](NOTICE.md).
-
+Five category icons and the frame from [Inventory Filter](https://gitverse.ru/FalloutMods/Fallout2-InventoryFilter) are used with permission from **Mr.Stalin**. All, Books and Keys are project additions. [Preview the panel](art/inventory-filter/native-sprites-preview.png).
 
 This public repository starts from a clean build60 snapshot. The earlier private development history was not imported. See [snapshot provenance](docs/publication.md).

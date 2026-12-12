@@ -96,7 +96,7 @@ static const GamepadKeyBinding gKeyBindings[] = {
 
 // Increment when gamepad behavior changes; logged at startup so the running
 // build can be verified from game.log.
-static constexpr int kGamepadBuild = 60;
+static constexpr int kGamepadBuild = 61;
 
 // Baseline build: hex snap is OFF by default (it was suspected of breaking
 // the cursor in menus). L4 toggles it for experimentation.

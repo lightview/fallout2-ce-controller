@@ -63,7 +63,7 @@ void controllerHelpShow()
             char title[140];
             snprintf(title, sizeof(title), "%d/%d  %s", page + 1, kPages, label(kHelpPages[page].title));
             text(18, 18, title);
-            text(18, 42, "FALLOUT 2 CE / CONTROLLER PREVIEW / BUILD 60");
+            text(18, 42, "FALLOUT 2 CE / CONTROLLER PREVIEW / BUILD 61");
             for (int i = 0; i < kHelpPages[page].count; i++) {
                 text(18, 68 + i * 18, label(kHelpPages[page].lines[i]));
             }

@@ -10,7 +10,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = 'v0.1.0-alpha.2-build60'
+VERSION = 'v0.1.0-alpha.3-build61'
 
 
 def one(directory, name):
@@ -21,7 +21,7 @@ def one(directory, name):
 
 def instructions(russian):
     if russian:
-        return '''# Установка Controller Preview — build60
+        return '''# Установка Controller Preview — build61
 
 Это модифицированная тестовая версия Fallout 2 CE, без игровых данных.
 Сделайте копии своей игры, конфигурации и сохранений. Используйте отдельную
@@ -55,12 +55,11 @@ Y / L / кнопка EN/RU в справке: AUTO, ENGLISH, RUSSIAN. Выбор
 
 BUILD.json содержит точный коммит, ссылку CI и SHA256 бинарника. SHA256SUMS
 на странице выпуска проверяет архив целиком. Компиляция и автотесты не заменяют
-игровую проверку. Эта версия ещё не прошла полный ручной тест build60.
+игровую проверку. Эта версия ещё не прошла полный ручной тест build61.
 
-Графика фильтра сгенерирована для проекта; исходники и происхождение есть в архиве исходников.
-Старая Git-история разработки содержит прежние референсы — см. NOTICE.md.
+Графика Inventory Filter от Mr.Stalin используется с разрешения автора. Подробности в NOTICE.md.
 '''
-    return '''# Install Controller Preview — build60
+    return '''# Install Controller Preview — build61
 
 This is a modified testing version of Fallout 2 CE, without game data.
 Back up your game, configuration and saves. Use a separate test folder and
@@ -94,10 +93,9 @@ Russian labels need Cyrillic game fonts. See controls.en.md for every context.
 
 BUILD.json records the exact source commit, CI URL and executable SHA256.
 SHA256SUMS on the release page verifies each entire archive. Compilation and
-automated tests do not replace gameplay testing. Build60 still needs manual QA.
+automated tests do not replace gameplay testing. Build61 still needs manual QA.
 
-The inventory artwork was generated for this project; sources and provenance are in the source archive.
-The development Git history still includes earlier reference assets; see NOTICE.md.
+Inventory Filter artwork by Mr.Stalin is used with permission. See NOTICE.md for credits.
 '''
 
 
@@ -128,11 +126,11 @@ def package(artifacts, output, commit, run_url):
                 b'; Merge this section into your existing fallout2.cfg; do not replace it.\n'
                 b'[controller]\nui_language=auto\n')
             shutil.copytree(one(artifact, 'notices'), folder / 'THIRD_PARTY_NOTICES')
-            metadata = {'version': VERSION, 'build': 60, 'platform': platform,
+            metadata = {'version': VERSION, 'build': 61, 'platform': platform,
                         'commit': commit, 'workflow': run_url,
                         'executable_artifact_sha256': hashlib.sha256(binary.read_bytes()).hexdigest(),
-                        'game_data_included': False, 'manual_build60_qa': 'pending',
-                        'publication': 'preview with project-generated inventory artwork; see NOTICE.md for source-history provenance'}
+                        'game_data_included': False, 'manual_build61_qa': 'pending',
+                        'publication': 'Inventory Filter by Mr.Stalin, used with permission, plus project icons. See NOTICE.md.'}
             (folder / 'BUILD.json').write_bytes((json.dumps(metadata, indent=2) + '\n').encode())
             if not platform.startswith('macos'):
                 shutil.copy2(binary, folder / name)
@@ -164,9 +162,9 @@ def package(artifacts, output, commit, run_url):
     source_archive = output / (source_name + '.zip')
     subprocess.run(['git', 'archive', '--format=zip', '--prefix=' + source_name + '/',
                     '--output=' + str(source_archive.resolve()), commit], cwd=ROOT, check=True)
-    source_metadata = {'version': VERSION, 'build': 60, 'commit': commit,
+    source_metadata = {'version': VERSION, 'build': 61, 'commit': commit,
                        'git_history_included': False, 'game_data_included': False,
-                       'artwork': 'project-generated; source prompts and hashes included'}
+                       'artwork': 'Inventory Filter by Mr.Stalin, used with permission, plus project icons. See NOTICE.md.'}
     with zipfile.ZipFile(source_archive, 'a', compression=zipfile.ZIP_DEFLATED) as archive:
         archive.writestr(source_name + '/SOURCE.json', json.dumps(source_metadata, indent=2) + '\n')
     archives.append(source_archive)

@@ -1,0 +1,47 @@
+{
+  "source_build": 59,
+  "mod": "Inventory Filter",
+  "author": "Mr.Stalin",
+  "url": "https://gitverse.ru/FalloutMods/Fallout2-InventoryFilter",
+  "mod_categories": [
+    "weapon",
+    "ammo",
+    "drug",
+    "armor",
+    "misc"
+  ],
+  "project_categories": [
+    "all",
+    "books",
+    "keys"
+  ],
+  "panels": "Adapted from the metal frame of main.pcx using its palette",
+  "prepared": {
+    "all-off.png": "15d84add55bd0a79b1c3277e34b882f0104bc384d7094c9d321abea45e21d8c9",
+    "all-hover_off.png": "d2a8788778c36e0e2bca0eaa127be8bf463446e5c24cbd2d50bfaf3278bc59b0",
+    "all-on.png": "9798f4af022502767daa588399367e833de0f15c609e1175c0ccd905e9dbc87d",
+    "weapon-off.png": "02af9e05b4178eb5bf8ef14186ca884c4ae0a75e1e39d1f34bde381cdd9c745a",
+    "weapon-hover_off.png": "92daf97b1acd10d4e6fb036de5dc82da202859cf268b4f9a8e2b0ac55b31217f",
+    "weapon-on.png": "233d3a2b5bb211043e1003abc4cd15ebdf1f197af6069a2864487ce238eaac6c",
+    "ammo-off.png": "8f4be001650107ecf862b4a50c518477c493408d9d63096e58a62175aeae09bc",
+    "ammo-hover_off.png": "a3336bdf868c4e39fb4c158453b898fafd6442280c8e82dec40138a0e7dbc572",
+    "ammo-on.png": "1f697980c43ec42d76ab7b0b96216ea0113afc632fc2fd59e5450969c9ddb583",
+    "drug-off.png": "dd2f25ee20d5d4e705b5f8e89fa089e4623ad9dc67496a6992c9446317822c84",
+    "drug-hover_off.png": "a267845dabaacfb9190abdf9d3bad3110947a35696768119e7c21e24af6974cf",
+    "drug-on.png": "5d2cdaea6ab46470738657963f766317b3074a168129cb4a99256110f2f60a3b",
+    "books-off.png": "ad736346b907a4aae457050b4c4047ababbb96d8d6a2c7cb773e636d0b8e51bd",
+    "books-hover_off.png": "81125c6e249cb0b427bc1d7cbe88f4e08ea91289599dd0e39d2f7e7332a648b3",
+    "books-on.png": "ee2fdc20c29762f43e23baea72b9ec804993df244a93eef293bd1f6868690aa6",
+    "armor-off.png": "e9453e5d8ccca8ad082af01550241a3015feefcb899e2387dd812a654bbeaf88",
+    "armor-hover_off.png": "32ff5873283a7885768fe32fe36828287ae20efe78f4388e4de37924517147db",
+    "armor-on.png": "e0c69ff0ab0cd8f439c2129427a9b31d6722b777e48f4c36dd5ab4d43cc68f18",
+    "keys-off.png": "b4565e2c70c23cd2e34bb23ae43bd3d385f7da19fb7621a0bc24861f483da9fc",
+    "keys-hover_off.png": "5791edfaa5e5cc06dcf201d48e653ff399e60c04fdf63270491e8825ee14e227",
+    "keys-on.png": "67d3453384f24a1cc730077965ba764e5446bac1a8701a68e57a6880e396702f",
+    "misc-off.png": "659685ded535d22223762fb4f30c95cba836e06be18fa1a9662f4475b2612dec",
+    "misc-hover_off.png": "ed0350a6d4bf86942727c2c4ffd0355e05e39b2b4ad000c7aeecb71bd5fe398d",
+    "misc-on.png": "aa5c8bfd7ea18fc38d624d3fc33a335ea70238de036190dd49012f9413312cb0",
+    "panel-vertical.png": "9a39e869ab657b3f749c18e6c62a722c8ecd65c921ff8d8f761aee4fc8deb1d2",
+    "panel-horizontal.png": "1ce77156d15ce57146cae8abec30a2c8b34a1e782a2349dac73e1b27cd2b8081"
+  }
+}
